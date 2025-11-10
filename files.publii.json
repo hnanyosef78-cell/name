@@ -1,0 +1,227 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "80482098925fa33e24c9d8acd9d56fbe"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/mrw",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/mrw/index.html",
+        "type": "file",
+        "md5": "86d96b5116df7dd0e988330a3ea06a51"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "f5baf24e992e2fbe0bb9b111e3e5f899"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "e8f9b836019f2178080f5a41c0c27147"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "b029c158708b9eee8d42655be05a6378"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/responsive/syb-2xl.jpg",
+        "type": "file",
+        "md5": "8d2ea0969e300d7d51973f56cb022987"
+    },
+    {
+        "path": "/media/website/responsive/syb-lg.jpg",
+        "type": "file",
+        "md5": "ecebfbfaa5a6223a7bf2f17047813ac2"
+    },
+    {
+        "path": "/media/website/responsive/syb-md.jpg",
+        "type": "file",
+        "md5": "27742ae72eae728939b014564258824b"
+    },
+    {
+        "path": "/media/website/responsive/syb-sm.jpg",
+        "type": "file",
+        "md5": "7a4aa9b024c229ff65f3604f08cb2ff9"
+    },
+    {
+        "path": "/media/website/responsive/syb-xl.jpg",
+        "type": "file",
+        "md5": "8d2ea0969e300d7d51973f56cb022987"
+    },
+    {
+        "path": "/media/website/responsive/syb-xs.jpg",
+        "type": "file",
+        "md5": "22e8b406c7360b28eedd61c0257d794b"
+    },
+    {
+        "path": "/media/website/syb.jpg",
+        "type": "file",
+        "md5": "f8d28c0b75625aaccaafc2ce97e3fa9d"
+    },
+    {
+        "path": "mrkz-rtl-lthfyz-lqrn-bwb-lnwr-llns-fy-lkwyt",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/mrkz-rtl-lthfyz-lqrn-bwb-lnwr-llns-fy-lkwyt/index.html",
+        "type": "file",
+        "md5": "568b1e255886d1cbe61195a984d615fe"
+    },
+    {
+        "path": "mrkz-rtl-lthfyz-lqrn-rhl-lymn-fy-zmn-ltqny",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/mrkz-rtl-lthfyz-lqrn-rhl-lymn-fy-zmn-ltqny/index.html",
+        "type": "file",
+        "md5": "2da62365022b469bca1d34009542568d"
+    },
+    {
+        "path": "mrkz-thfyz-lqran-fy-lkwyt-llns-wn-lyn-rhl-lymn-fy-zmn-ltknwlwjy",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/mrkz-thfyz-lqran-fy-lkwyt-llns-wn-lyn-rhl-lymn-fy-zmn-ltknwlwjy/index.html",
+        "type": "file",
+        "md5": "bc6d3cfd333f1cf2151734e1348fb745"
+    },
+    {
+        "path": "mrkz-thfyz-lqran-fy-lkwyt-llns-wn-lyn-rsl-ymny-fy-aasr-ltknwlwjy",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/mrkz-thfyz-lqran-fy-lkwyt-llns-wn-lyn-rsl-ymny-fy-aasr-ltknwlwjy/index.html",
+        "type": "file",
+        "md5": "7c5298f4fac05d1d671ba50f2b1a51c2"
+    },
+    {
+        "path": "mrkz-thfyz-lqran-fy-lkwyt-llns-wn-lyn-tryq-lnwr-mn-lbyt-l~-ljn",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/mrkz-thfyz-lqran-fy-lkwyt-llns-wn-lyn-tryq-lnwr-mn-lbyt-l~-ljn/index.html",
+        "type": "file",
+        "md5": "c406488b64a436118f1fa17cff69315a"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "a99034f7abd65fa69a241cbc792752a0"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "85e4ead69667b4d242dc724bd73bb588"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "616ca43fac423b21d327aea7626f7dde"
+    }
+]
